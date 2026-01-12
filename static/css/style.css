@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #faf8ef;
+    text-align: center;
+}
+
+h1 {
+    color: #776e65;
+}
+
+#board {
+    width: 320px;
+    height: 320px;
+    margin: 20px auto;
+    background: #bbada0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    padding: 5px;
+}
+
+.cell {
+    background: #cdc1b4;
+    font-size: 28px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #776e65;
+}
